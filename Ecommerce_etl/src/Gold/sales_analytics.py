@@ -31,7 +31,7 @@ def gold_sales_analytics():
 
             F.avg("price")
              .cast("decimal(18,2)")
-             .alias("avg_selling_price"),
+             .alias("avg_sell_price"),
 
             F.round(F.avg("review_score"),2)
              .alias("avg_review_score")
