@@ -70,6 +70,7 @@ def run_silver(spark):
         # Silver
         valid_df.write \
             .format("delta")\
+            .option("mergeSchema", "true") \
             .mode("overwrite") \
             .saveAsTable(f"ecommerce.silvers.{table_name}")
             
@@ -79,6 +80,7 @@ def run_silver(spark):
         # Quarantine
         invalid_df.write \
             .format("delta")\
+            .option("mergeSchema", "true") \
             .mode("overwrite") \
             .saveAsTable(f"ecommerce.quarnite.{table_name}")
 

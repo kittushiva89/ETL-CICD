@@ -115,6 +115,7 @@ def write_sales_fact():
         .format("delta") \
         .mode("overwrite") \
         .option("overwriteSchema", "true")\
+        .option("mergeSchema", "true")\
         .saveAsTable("ecommerce.silvers.sales_fact")
 
 
