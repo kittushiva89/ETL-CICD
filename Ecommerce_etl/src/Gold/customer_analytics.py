@@ -20,7 +20,7 @@ def gold_customer_analytics():
 
             F.avg("payment_value")
              .cast("decimal(18,2)")
-             .alias("avg_paymnet_value"),
+             .alias("avg_payment_value"),
 
             F.countDistinct("product_id")
              .alias("products_purchased"),
