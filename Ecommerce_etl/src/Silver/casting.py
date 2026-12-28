@@ -1,10 +1,6 @@
 from pyspark.sql.functions import col, lit, expr, try_to_date, try_to_timestamp
-import os
-import sys
 
-sys.path.append("/Workspace/Users/shivakrishna6687@gmail.com/Drafts")
-
-from ETL.Configuration.schema_config import column_types
+from Configuration.schema_config import column_types
 
 
 
